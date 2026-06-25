@@ -92,7 +92,7 @@ git push -u origin main
 
 Jika ingin langsung melakukan remote dan push dengan menggunakan IDE atau Code Editor seperti Visual Studio Code, Anda dapat menggunakan fitur Git bawaan dari IDE tersebut. Pastikan Anda sudah login ke akun GitHub Anda melalui IDE.
 
-##🔄 Melakukan Perubahan (Update Code)
+## 🔄 Melakukan Perubahan (Update Code)
 Jika Anda melakukan perubahan pada code, gunakan perintah standar berikut untuk memperbaruinya di GitHub:
 
 ```bash
