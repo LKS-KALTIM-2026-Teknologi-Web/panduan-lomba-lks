@@ -51,7 +51,7 @@ Pada bagian struktur ini terdapat 1 file yang masukkan ke dalam repository di lu
 1. Buka halaman Organization: **LKS-KALTIM-2026-Teknologi-Web**. 
 2. Klik tombol **"New Repository"**. 
 3. Isi Repository name dengan format: nama-peserta-nama-sekolah (pastikan huruf kecil semua tanpa simbol terlarang). 
-4. Atur visibilitas menjadi Public (atau sesuai instruksi panitia). 
+4. Atur visibilitas repository menjadi Private. 
 5. Jangan centang "Add a README file" karena Anda akan menggunakan file README.md ini dari komputer lokal. 
 6. Klik Create repository.
 
