@@ -17,7 +17,7 @@ Ketentuan Tambahan:
 - Tidak boleh menggunakan spasi atau atribut simbol lain, kecuali garis bawah (_) atau tanda hubung (-). Contoh yang Benar: budi-smkn-1-samarinda
 - Jika nama perserta terdapat 3 kata maka cukup menggunakan nama panggilan Contoh : Muhammad Ramzi Ramadhan menjadi *ramzi-smkn-1-samarinda*
 
-###2. Aturan Struktur Folder Project
+### 2. Aturan Struktur Folder Project
 Jika Anda memiliki 2 project aplikasi yang berbeda, Anda hanya boleh membuat 1 repositori. Masukkan kedua project tersebut ke dalam sub-folder di dalam repositori yang sama.
 
 Contoh Struktur Direktori:
@@ -72,7 +72,7 @@ git add .
 git commit -m "Initial commit: menambahkan biodata dan project aplikasi"
 
 ```
-###Langkah 3: Hubungkan ke GitHub & Push Code
+### Langkah 3: Hubungkan ke GitHub & Push Code
 Salin URL repositori yang baru saja Anda buat di GitHub, lalu jalankan perintah berikut di terminal:
 
 ```bash
